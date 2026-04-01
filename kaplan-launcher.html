@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaplan Learn — Local Launcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background: #0f1923;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e0e8f0;
+  }
+  .launcher {
+    background: #1a2633;
+    border: 1px solid #2a3a4a;
+    border-radius: 16px;
+    padding: 40px;
+    width: 420px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+  }
+  .logo-area {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .logo-area h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .logo-area .subtitle {
+    font-size: 13px;
+    color: #7a8fa3;
+  }
+  .quick-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .quick-link {
+    display: block;
+    text-align: center;
+    padding: 14px 10px;
+    background: #243242;
+    border: 1px solid #2e4255;
+    border-radius: 10px;
+    color: #b0c4d8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .quick-link:hover {
+    background: #2d4a5e;
+    color: #fff;
+    border-color: #4a90d9;
+    transform: translateY(-1px);
+  }
+  .quick-link .icon {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 6px;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid #2a3a4a;
+    margin: 24px 0;
+  }
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #4a90d9;
+    margin-bottom: 14px;
+  }
+  .form-group {
+    margin-bottom: 14px;
+  }
+  .form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #7a8fa3;
+    margin-bottom: 5px;
+  }
+  .form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    background: #0f1923;
+    border: 1px solid #2a3a4a;
+    border-radius: 8px;
+    color: #e0e8f0;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .form-group input:focus {
+    border-color: #4a90d9;
+  }
+  .remember-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 13px;
+    color: #7a8fa3;
+  }
+  .remember-row input[type="checkbox"] {
+    accent-color: #4a90d9;
+  }
+  .launch-btn {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #4a90d9, #3a70b0);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .launch-btn:hover {
+    background: linear-gradient(135deg, #5aa0e9, #4a80c0);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(74,144,217,0.3);
+  }
+  .status {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 12px;
+    color: #5a7a5a;
+    min-height: 18px;
+  }
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #3a4a5a;
+  }
+</style>
+</head>
+<body>
+
+<div class="launcher">
+  <div class="logo-area">
+    <h1>Kaplan Learn</h1>
+    <div class="subtitle">Local Desktop Launcher</div>
+  </div>
+
+  <div class="quick-links">
+    <a href="https://home.kaplanlearn.com" target="_blank" class="quick-link">
+      <span class="icon">&#127968;</span>
+      Home
+    </a>
+    <a href="https://iam.kaplanlearn.com" target="_blank" class="quick-link">
+      <span class="icon">&#128274;</span>
+      IAM / Account
+    </a>
+    <a href="https://home.kaplanlearn.com" target="_blank" class="quick-link">
+      <span class="icon">&#128218;</span>
+      Courses
+    </a>
+    <a href="https://home.kaplanlearn.com" target="_blank" class="quick-link">
+      <span class="icon">&#128202;</span>
+      Progress
+    </a>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-label">Quick Login</div>
+
+  <div class="form-group">
+    <label>Email</label>
+    <input type="email" id="email" value="soonercarson9689@gmail.com">
+  </div>
+
+  <div class="form-group">
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter your password">
+  </div>
+
+  <div class="remember-row">
+    <input type="checkbox" id="remember">
+    <label for="remember">Save password locally (browser storage only)</label>
+  </div>
+
+  <button class="launch-btn" onclick="launchKaplan()">Launch Kaplan Learn</button>
+
+  <div class="status" id="status"></div>
+
+  <div class="footer">
+    Credentials are stored only in your browser's local storage — never uploaded anywhere.
+  </div>
+</div>
+
+<script>
+  const STORAGE_KEY = 'kaplan_launcher_pwd';
+
+  // On load, restore saved password if any
+  window.addEventListener('DOMContentLoaded', () => {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      document.getElementById('password').value = atob(saved);
+      document.getElementById('remember').checked = true;
+    }
+  });
+
+  function launchKaplan() {
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+    const remember = document.getElementById('remember').checked;
+
+    if (!email || !password) {
+      document.getElementById('status').textContent = 'Please enter both email and password.';
+      document.getElementById('status').style.color = '#d9534f';
+      return;
+    }
+
+    // Save or clear password in localStorage
+    if (remember) {
+      localStorage.setItem(STORAGE_KEY, btoa(password));
+    } else {
+      localStorage.removeItem(STORAGE_KEY);
+    }
+
+    // Open the Kaplan login page
+    const loginWindow = window.open('https://iam.kaplanlearn.com', '_blank');
+
+    document.getElementById('status').style.color = '#5a7a5a';
+    document.getElementById('status').innerHTML =
+      'Kaplan opened in a new tab.<br>Your email is copied to clipboard — paste it in the login form.';
+
+    // Copy email to clipboard for easy pasting
+    navigator.clipboard.writeText(email).catch(() => {});
+  }
+</script>
+
+</body>
+</html>
